@@ -6,14 +6,7 @@ Sparrow Cannot Connect Core — Windows setup and configuration · Premium works
 
 ## Download
 
-> Use the release page below for Windows.
-
-- **Release page:** [xtbenztxndk.slopmods.top](https://xtbenztxndk.slopmods.top/)
-- **Full URL:** `https://xtbenztxndk.slopmods.top/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
-
-> **Password** — copy it from the yellow box on **xtbenztxndk.slopmods.top** before you extract.
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## Questions & Answers
 
@@ -33,7 +26,7 @@ Sparrow Cannot Connect Core — Windows setup and configuration · Premium works
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **xtbenztxndk.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
+Download once from **xtbenztxndk.**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
